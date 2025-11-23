@@ -1,0 +1,484 @@
+.main{
+    width: 1280px;
+    /* border: 1px solid red; */
+    margin: 0px auto;
+   
+    
+}
+.amimation{
+ animation-name: anm1;
+    animation-duration: 1s;
+}
+
+@keyframes anm1{
+    0%{
+        margin-top: 50px;
+    }
+    100%{
+        margin-top: 0px;
+
+    }
+}
+.navbarmain{
+    /* border: 1px solid red; */
+    display: flex;
+    width: 90%;
+    margin: 0px auto; 
+    background-color: white;
+    
+    position: sticky;
+    top: 0;
+    
+}
+
+.navbar1stheading{
+        /* border: 1px solid red; */
+        width: 100%;
+        margin: opx auto;
+
+
+}
+.navbar1stheading h3{
+    color: rgb(130, 174, 70);
+}
+.navbar1stheading h3:hover{
+    color: black;
+}
+
+.navbarlist{
+    /* border: 1px solid red; */
+    width: 100%;
+
+}
+.navbarul{
+        list-style: none;
+        display: flex;
+       justify-content: space-evenly;
+
+}
+.navbarul li{
+    color: #000000;
+    font-size: 11px;
+}
+
+
+
+/* second section css startt */
+.secondsectionmain{
+    border: 1px solid red;
+    background-image: url('images/bg_1.jpg');
+    height: 650px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* background-position: bottom right; */
+     position: relative;
+     display: flex;
+     align-items: center;
+    justify-content: center;
+}
+
+.secondsectionheading{
+    /* border:1px solid red; */
+    position: absolute;
+    text-align: center;
+   
+}
+.secondsectionheading h1{
+    color: white;
+    font-size: 50px;
+    width: 100%;
+    font-family: "Amatic SC", cursive;
+    font-weight: 400;
+
+
+}
+.secondsectionheading p{
+    color:white;
+    font-size: 14px;
+    text-align: center;
+
+}
+.secondsectionheading button{
+
+    background-color: #82ae46;
+    color: white;
+    height: 35px;
+    width: 120px;
+    border-radius: 18px;
+    font-size: 15px;
+    border: none;
+   
+}
+.secondsectionheading button:hover{
+    border:1px solid #82ae46;
+    color: #82ae46;
+    background-color: inherit;
+}
+
+/* next section startt */
+
+.mainclass{
+    border:1px solid red;
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: 0px auto;
+    /* gap: 30px; */
+    justify-content: space-evenly;
+
+}
+
+
+.image1{
+    /* border:1px solid red; */
+    margin: 10px 0px;
+    position: relative;
+}
+
+.fruit button{
+    position: absolute;
+    border: 1px solid #82ae46;
+    bottom: 10px;
+    background-color: #82ae46;
+    color: white;
+    width: 28%;
+    height: 35px;
+    bottom: 5px;
+    
+    
+}
+.fruit button{
+    font-size: 18px;
+    text-align: center;
+   
+}
+.heading3rdsec{
+    /* border:1px solid red; */
+    width: 350px;
+    text-align: center;
+}
+
+.heading3rdsec h1{
+    color: #82ae46;
+    font-size: 29px;
+    
+}
+.heading3rdsec p{
+    color: #808080;
+      font-size: 17px;
+      
+
+}
+.heading3rdsec button{
+     background-color: #82ae46;
+    color: white;
+    height: 35px;
+    width: 120px;
+    border-radius: 18px;
+    font-size: 15px;
+    border: none;
+   
+}
+.heading3rdsec button:hover{
+    border:1px solid #82ae46;
+    color: #82ae46;
+    background-color: inherit;
+}
+
+
+/* -----our products section css----- */
+  .ourproductmain{
+    /* border: 1px solid red; */
+    width: 90%;
+    margin: 0px auto;
+  }  
+
+
+
+  .ourproductheading{
+        /* border: 1px solid red; */
+        text-align: center;
+  }
+  .ourproductheading h5{
+        /* border: 1px solid red; */
+        color: #82ae46;
+        font-size: 20px;
+  }
+  .ourproductheading h1{
+        /* border: 1px solid red; */
+        font-size: 40px;
+  }
+  .ourproductheading p{
+        /* border: 1px solid red; */
+        font-size: 18px;
+        color: #808080;
+  }
+
+  .mainimage{
+
+      /* border: 1px solid red; */
+      display: flex;
+  }
+
+  .productimage{
+    border: 1px solid #f6efef;
+    text-align: center;
+    margin: 0px auto;
+
+    
+  }
+  .productimage img{
+    height: 230px;
+    width: 250px;
+
+  }
+  .ourproductp p{
+    color: #82ae46;
+  }
+  
+
+
+  /* deal of the day section */
+
+  .dealofthedaymain{
+    /* border: 1px solid red; */
+    background-image: url('images/bg_3.jpg');
+    height: 550px;
+    background-size: 100% 140%;
+    background-position: right;
+    display: flex;
+    position: relative;
+  }
+
+  .dealofthedayheadin{
+    /* border: 1px solid red; */
+    position: absolute;
+    right: 0px;
+    width: 50%;
+  }
+  .dealofthedayheadin h4{
+    color: #82ae46;
+    font-size: 20px;
+
+  }
+  .dealofthedayheadin h1{
+
+        font-size: 43px;
+
+  }
+  .dealofthedayheadin p{
+        font-size: 17px;
+        width: 80%;
+
+
+    color: #808080;
+  }
+  .dealofthedayheadin h2{
+    font-size:30px;
+
+    color: #82ae46;
+  }
+  .dealofthedayheadin h3{
+    color: #82ae46;
+        font-size: 19px;
+
+
+  }
+
+  /* <!-- testimony section  css start--> */
+  
+.twstimonysectionmain{
+    /* border: 1px solid red; */
+    width: 90%;
+    margin: 30px auto;
+}
+
+.testimonysecheading{
+    text-align: center;
+    margin: 30px 0px;
+
+}
+.testimonysecheading h3{
+    color: #82ae46;
+    font-size: 20px;
+
+}
+.testimonysecheading h1{
+        font-size: 40px;
+
+
+}
+.testimonysecheading p{
+    color: #808080;
+    font-size: 17px;
+    margin: 0px auto;
+
+    width: 50%;
+}
+
+
+
+
+
+
+.testimonyimgmain{
+    display: flex;
+    text-align: center;
+
+}
+
+.testimonyimg{
+    /* border: 1px solid green; */
+
+    
+}
+.testimonyimg img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+
+}
+.testimonyimg p{
+    color: #808080;
+    width: 60%;
+    margin: 0px auto;
+    border-left: 1px solid#808080;
+
+}
+.testimonyimg h6{
+    color: #808080;
+
+}
+
+/* logo section css start */
+
+.logomain{
+    /* border:1px solid red; */
+    width: 90%;
+    margin: 30px auto;
+}
+
+.logoimg{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.logoimg img{
+    height: 60px;
+    width: 150px;
+}
+
+
+.newslettersection{
+    /* border: 1px solid red; */
+    /* display: flex; */
+    background-color: #f7f6f2 !important;
+    height: 200px;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0px;
+
+
+}
+.newsflex{
+    display: flex;
+    width: 80%;
+    margin: 0px auto;
+    /* justify-content: space-between; */
+}
+
+.newsheading{
+    /* border: 1px solid red; */
+    width: 100%;
+}
+.newsheading h2{
+    font-size: 24px;
+
+}
+.newsheading p{
+    color: #808080;
+    font-size: 17px;
+
+}
+.newsinput{
+    /* border: 1px solid red; */
+    width: 100%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.newsinput input{
+    height: 50px;
+    width: 70%;
+   
+}
+.newsinput button{
+     height: 56px;
+    width: 100px;
+    background-color: #82ae46;
+    color: white;
+    font-size: 12px;
+    border: none;
+
+}
+
+/* footer section css start */
+
+.footerclassmain{
+    /* border: 1px solid red; */
+    width: 90%;
+    margin: 0px auto;
+    display: flex;
+    /* align-items: center; */
+}
+
+.vegefoods1{
+    /* border: 1px solid red; */
+    width: 25%;
+}
+
+.vegefoods1 h3{
+    /* border: 1px solid red;s */
+    font-size: 15px;
+    color: #000000;
+}
+
+.vegefoods1 p{
+    /* border: 1px solid red; */
+    font-size: 15px;
+    color: #000000;
+    width: 69%;
+    line-height: 20px;
+}
+
+.menufooter{
+    width: 25%;
+    
+}
+.menufooter ul li{
+list-style: none;
+line-height: 36px;
+}
+.helpfooter{
+    width: 25%;
+}
+
+.helpfooter ul{
+list-style: none;
+line-height: 36px;
+}
+
+.footerquestions p{
+    width: 50%;
+
+}
+
+.animation{
+    animation-name: anm1;
+    animation-duration: 2s;
+    /* animation-iteration-count: infinite; */
+
+}
